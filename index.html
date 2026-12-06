@@ -1453,23 +1453,23 @@
                   <span class="term-btn term-max"></span>
                 </div>
                 <div class="terminal-tabs">
-                  <button class="terminal-tab active" onclick="switchTab(this, 'tab-eval')">cloudpath.py</button>
+                  <button class="terminal-tab active" onclick="switchTab(this, 'tab-eval')">ewd-gateway.py</button>
                   <button class="terminal-tab" onclick="switchTab(this, 'tab-agents')">mortemtrace.log</button>
                   <button class="terminal-tab" onclick="switchTab(this, 'tab-idp')">idp.sh</button>
                 </div>
               </div>
 
               <div class="terminal-body">
-                <!-- Pane 1: CloudPath / EarnWithDevOps Deterministic Grader -->
+                <!-- Pane 1: EarnWithDevOps (cloudpath) Architecture & Deterministic Grader -->
                 <div id="tab-eval" class="terminal-pane active">
-                  <p><span class="t-prompt">ewd-grader $</span> <span class="t-cmd">.venv/bin/pytest -q</span></p>
-                  <p class="t-info">[CLOUDPATH] Loading curriculum tracks: aws (33) · gcp (40) · bukka/kolo labs (24)</p>
-                  <p class="t-info">[TUTOR] LLM coaching active (Socratic hints only — grading path isolated)</p>
-                  <p class="t-info">[VERIFY] Checking real PR diff + AWS/GCP resource state via labkit scripts...</p>
-                  <p><span class="t-badge">GRADER</span> <span class="t-success">✔ 256 passed, 0 failed in 3.84s (deterministic check passed)</span></p>
-                  <p><span class="t-badge">GUARDRAIL</span> <span class="t-cyan">✔ Zero LLM involvement in pass/fail scoring</span></p>
+                  <p><span class="t-prompt">ewd-app $</span> <span class="t-cmd">pytest -q tests/  # FastAPI + Three.js + Shell/HCL</span></p>
+                  <p class="t-info">[AI GATEWAY] Claude &amp; Gemini · prompt-versioned · spend-capped · injection-logged</p>
+                  <p class="t-info">[INTERVIEW] Three.js TalkingHead 3D avatar + Kokoro-ONNX TTS + OpenCV verify</p>
+                  <p class="t-info">[VERIFY] Deterministic labkit Shell/Terraform checks + GitHub PR diff grading</p>
+                  <p><span class="t-badge">SUITES</span> <span class="t-success">✔ 43 pytest &amp; Playwright E2E test modules green (no LLM in pass/fail path)</span></p>
+                  <p><span class="t-badge">CHANNELS</span> <span class="t-cyan">✔ Web (ewd.alamztech.com) · Telegram · WhatsApp</span></p>
                   <p style="margin-top: 10px; color: var(--accent-emerald); font-weight: 600;">
-                    ⚡ Delivered text-first over low-bandwidth connections at ewd.alamztech.com
+                    ⚡ Multi-stack platform: Python, JavaScript, HTML, Shell, Terraform (HCL), Docker
                   </p>
                 </div>
 
@@ -1507,9 +1507,9 @@
       <div class="container">
         <div class="metrics-grid">
           <div class="metric-card">
-            <div class="metric-val">256 Tests</div>
-            <div class="metric-label">Deterministic AI Grading</div>
-            <div class="metric-sub">Automated pytest &amp; lab verification powering EarnWithDevOps</div>
+            <div class="metric-val">43 Suites</div>
+            <div class="metric-label">Deterministic &amp; E2E Tests</div>
+            <div class="metric-sub">pytest &amp; Playwright browser suites verifying EarnWithDevOps</div>
           </div>
 
           <div class="metric-card">
@@ -1613,15 +1613,18 @@
               <div class="creator-type">
                 <i class="fas fa-terminal"></i> EdTech AI · Live
               </div>
-              <h3>EarnWithDevOps &amp; CloudPath</h3>
+              <h3>EarnWithDevOps</h3>
               <p>
-                AI-assisted cloud and DevOps apprenticeship platform featuring an embedded Socratic AI tutor across 24 GCP and AWS tasks, isolated sandbox environments, and a deterministic grading engine (256 pytest checks, CLI verification, GitHub API checks—never LLM-graded).
+                Full-stack cloud and DevOps apprenticeship platform (<code style="font-size: 0.82rem;">ewd.alamztech.com</code>) spanning a FastAPI backend, Jinja2/HTML/JavaScript web portal, Three.js 3D avatar spoken-interview engine (Kokoro-ONNX TTS &amp; OpenCV verification), versioned Claude/Gemini AI gateway with spend caps, and deterministic Shell/Terraform/GitHub PR lab grading tested across 43 pytest and Playwright E2E suites.
               </p>
               <div class="exp-tags" style="margin-top: 12px;">
-                <span class="exp-tag">Python</span>
-                <span class="exp-tag">AI Tutor</span>
-                <span class="exp-tag">Deterministic Grading</span>
-                <span class="exp-tag">GCP &amp; AWS</span>
+                <span class="exp-tag">Python / FastAPI</span>
+                <span class="exp-tag">JavaScript / Three.js</span>
+                <span class="exp-tag">HTML / CSS</span>
+                <span class="exp-tag">Terraform / Shell</span>
+                <span class="exp-tag">Claude &amp; Gemini</span>
+                <span class="exp-tag">Kokoro-ONNX &amp; OpenCV</span>
+                <span class="exp-tag">Playwright</span>
               </div>
             </div>
             <a href="https://ewd.alamztech.com" target="_blank" class="creator-link">
@@ -1818,7 +1821,7 @@
               <li>
                 <i class="fas fa-angle-right"></i>
                 <div>
-                  <strong>EarnWithDevOps &amp; CloudPath (<a href="https://ewd.alamztech.com" target="_blank" style="color: var(--accent-cyan); text-decoration: none;">ewd.alamztech.com</a>):</strong> Engineered an AI-assisted cloud and DevOps apprenticeship platform and Telegram coaching system featuring an embedded AI tutor across 24 GCP and AWS tasks, isolated cloud lab environments, and a deterministic grading engine (256 automated pytest tests, verification scripts, and GitHub API checks—without relying on an LLM for pass/fail scoring), built text-first for low-bandwidth mobile connections.
+                  <strong>EarnWithDevOps (<a href="https://ewd.alamztech.com" target="_blank" style="color: var(--accent-cyan); text-decoration: none;">ewd.alamztech.com</a>):</strong> Built a multi-channel cloud &amp; DevOps apprenticeship platform in Python (FastAPI), JavaScript, HTML/CSS, Shell, Terraform (HCL), and GitHub Actions—featuring a versioned Claude/Gemini AI gateway with spend caps, a Three.js 3D spoken-interview engine (Kokoro-ONNX neural TTS, WebM audio/video, OpenCV face checks), and deterministic lab/PR verification backed by 43 pytest and Playwright E2E test suites.
                 </div>
               </li>
               <li>
