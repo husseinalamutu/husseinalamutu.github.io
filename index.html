@@ -3,15 +3,15 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Hussein Alamutu | Senior Infrastructure & Platform Engineer</title>
-  <meta name="description" content="Senior Infrastructure & Platform Engineer specializing in high-trust GitOps, multi-tenant Kubernetes (EKS), Backstage developer platforms, and AI-assisted operational toil reduction.">
-  <meta name="keywords" content="Hussein Alamutu, Platform Engineer, Infrastructure Engineer, DevOps, Kubernetes, EKS, Terraform, ArgoCD, Backstage, FinOps, GitOps">
+  <title>Hussein Alamutu | Applied AI &amp; Systems Engineer</title>
+  <meta name="description" content="Applied AI &amp; Systems Engineer building production LLM and multi-agent applications in Python and TypeScript, deterministic evaluation harnesses, safety-guarded social-impact tools, and resilient Kubernetes/GitOps platforms.">
+  <meta name="keywords" content="Hussein Alamutu, Applied AI Engineer, Systems Engineer, Python, TypeScript, LLM Evaluation, Multi-Agent Systems, Playwright, Kubernetes, Terraform, ArgoCD, DevOps">
   <meta name="author" content="Hussein Alamutu">
 
   <!-- OpenGraph / Social -->
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Hussein Alamutu | Senior Infrastructure & Platform Engineer">
-  <meta property="og:description" content="Architecting high-trust cloud platforms and eliminating developer friction. Infrastructure-as-a-Product, multi-tenant Kubernetes, and AI-augmented platform operations.">
+  <meta property="og:title" content="Hussein Alamutu | Applied AI &amp; Systems Engineer">
+  <meta property="og:description" content="Building production applied AI systems, deterministic evaluation harnesses, and high-trust cloud platforms in Python, TypeScript, and Kubernetes.">
   <meta property="og:url" content="https://husseinalamutu.github.io">
 
   <!-- Favicon -->
@@ -433,11 +433,26 @@
       border: none;
       color: var(--text-muted);
       font-family: var(--font-mono);
-      font-size: 0.75rem;
-      padding: 4px 10px;
+      font-size: 0.74rem;
+      padding: 4px 9px;
       border-radius: 6px;
       cursor: pointer;
+      white-space: nowrap;
       transition: all 0.2s ease;
+    }
+
+    .hero-content,
+    .terminal-col,
+    .terminal-window,
+    .metrics-grid > *,
+    .philosophy-grid > *,
+    .creator-grid > *,
+    .skills-categories > *,
+    .credentials-grid > *,
+    .case-study-details > *,
+    .arch-flow > * {
+      min-width: 0;
+      max-width: 100%;
     }
 
     .terminal-tab.active {
@@ -453,6 +468,8 @@
       color: #e2e8f0;
       line-height: 1.7;
       min-height: 290px;
+      overflow-x: auto;
+      overflow-wrap: break-word;
     }
 
     .terminal-pane {
@@ -584,7 +601,7 @@
       max-width: 680px;
     }
 
-    /* Systems Philosophy Cards (Buffer Alignment) */
+    /* Systems Philosophy Cards */
     .philosophy-grid {
       display: grid;
       grid-template-columns: repeat(2, 1fr);
@@ -908,6 +925,11 @@
       line-height: 1.6;
     }
 
+    .exp-points li > div {
+      min-width: 0;
+      overflow-wrap: anywhere;
+    }
+
     .exp-points li strong {
       color: var(--text-primary);
     }
@@ -937,7 +959,7 @@
       color: var(--text-muted);
     }
 
-    /* Public Creator & Open Source (Tailored for Buffer) */
+    /* Public Creator & Community */
     .creator-grid {
       display: grid;
       grid-template-columns: repeat(2, 1fr);
@@ -1202,7 +1224,8 @@
 
     .footer-links {
       display: flex;
-      gap: 20px;
+      flex-wrap: wrap;
+      gap: 14px 20px;
     }
 
     .footer-links a {
@@ -1255,14 +1278,49 @@
     }
 
     @media (max-width: 640px) {
+      .container {
+        padding: 0 16px;
+      }
+      .navbar {
+        gap: 10px;
+      }
+      .brand-name {
+        font-size: 0.95rem;
+      }
+      .brand-role {
+        font-size: 0.7rem;
+      }
       .metrics-grid {
         grid-template-columns: 1fr;
       }
       .arch-flow {
         grid-template-columns: 1fr;
       }
+      .hero {
+        padding: 40px 0 36px;
+      }
       .hero-content h1 {
-        font-size: 2.2rem;
+        font-size: 2rem;
+      }
+      .status-badge {
+        font-size: 0.72rem;
+        padding: 6px 12px;
+        max-width: 100%;
+      }
+      .exp-item,
+      .philosophy-card,
+      .creator-card,
+      .skill-cat-card,
+      .credential-card {
+        padding: 22px 18px;
+      }
+      .case-study-hero,
+      .architecture-diagram,
+      .case-study-details {
+        padding: 24px 18px;
+      }
+      .contact-card {
+        padding: 36px 20px;
       }
       .exp-top {
         flex-direction: column;
@@ -1314,17 +1372,18 @@
           <img src="images/HusseinAlamutu.jpeg" alt="Hussein Alamutu" class="brand-avatar" onerror="this.style.display='none'">
           <div class="brand-text">
             <span class="brand-name">Hussein Alamutu <span class="cursor">_</span></span>
-            <span class="brand-role">Platform & Infrastructure</span>
+            <span class="brand-role">Applied AI &amp; Systems</span>
           </div>
         </a>
 
         <div class="nav-items">
           <ul class="nav-links">
-            <li><a href="#philosophy" class="nav-link">Philosophy</a></li>
+            <li><a href="#philosophy" class="nav-link">Principles</a></li>
+            <li><a href="#ai-systems" class="nav-link">AI Systems</a></li>
             <li><a href="#case-study" class="nav-link">Platform IDP</a></li>
             <li><a href="#experience" class="nav-link">Experience</a></li>
-            <li><a href="#creator" class="nav-link">Public Work</a></li>
-            <li><a href="#skills" class="nav-link">Tooling</a></li>
+            <li><a href="#creator" class="nav-link">Community</a></li>
+            <li><a href="#skills" class="nav-link">Skills</a></li>
           </ul>
 
           <div class="nav-actions">
@@ -1346,22 +1405,22 @@
           <div class="hero-content">
             <div class="status-badge">
               <span class="status-dot"></span>
-              <span>Available for Senior Platform & Infrastructure Roles (Remote & Async Teams)</span>
+              <span>Applied AI &amp; Systems Engineer · Open to Remote &amp; Social-Impact Teams</span>
             </div>
 
             <h1>
-              Engineering High-Trust <br>
-              <span class="gradient-text">Developer Platforms</span> <br>
-              & Production GitOps.
+              Building Production <br>
+              <span class="gradient-text">Applied AI Systems</span> <br>
+              &amp; Resilient Platforms.
             </h1>
 
             <p class="hero-description">
-              Senior Infrastructure & Platform Engineer treating internal developer experience as a first-class product. Specializing in multi-tenant Kubernetes (EKS), modular Terraform, zero-downtime GitOps sync loops (ArgoCD), and safe agentic AI workflows that eliminate operational toil.
+              Applied AI &amp; Systems Engineer with 4+ years of hands-on experience building production software in Python and TypeScript/JavaScript, engineering LLM and multi-agent workflows with deterministic evaluation and safety guardrails, and operating reliable cloud infrastructure (Kubernetes, Terraform, AWS, GCP).
             </p>
 
             <div class="hero-cta">
-              <a href="#case-study" class="btn btn-primary">
-                <i class="fas fa-cubes"></i> Explore Platform IDP
+              <a href="#ai-systems" class="btn btn-primary">
+                <i class="fas fa-robot"></i> Explore AI Systems
               </a>
               <a href="#experience" class="btn btn-secondary">
                 <i class="fas fa-timeline"></i> View Experience
@@ -1376,10 +1435,10 @@
                 <i class="fas fa-map-pin"></i> Abuja, Nigeria (Remote Worldwide)
               </div>
               <div class="hero-highlight-item">
-                <i class="fas fa-shield-halved"></i> Async-First & Blameless Runbooks
+                <i class="fas fa-shield-halved"></i> Deterministic Evals &amp; Safety Guardrails
               </div>
               <div class="hero-highlight-item">
-                <i class="fas fa-bolt"></i> 5-Day Onboarding → &lt;5 Minutes
+                <i class="fas fa-bolt"></i> Low-Bandwidth &amp; Offline-First AI
               </div>
             </div>
           </div>
@@ -1394,45 +1453,47 @@
                   <span class="term-btn term-max"></span>
                 </div>
                 <div class="terminal-tabs">
-                  <button class="terminal-tab active" onclick="switchTab('tab-idp')">idp-scaffold.sh</button>
-                  <button class="terminal-tab" onclick="switchTab('tab-k8s')">k8s-triage.log</button>
-                  <button class="terminal-tab" onclick="switchTab('tab-ai')">ai-audit.yaml</button>
+                  <button class="terminal-tab active" onclick="switchTab(this, 'tab-eval')">cloudpath.py</button>
+                  <button class="terminal-tab" onclick="switchTab(this, 'tab-agents')">mortemtrace.log</button>
+                  <button class="terminal-tab" onclick="switchTab(this, 'tab-idp')">idp.sh</button>
                 </div>
               </div>
 
               <div class="terminal-body">
-                <!-- Pane 1: IDP Scaffolder -->
-                <div id="tab-idp" class="terminal-pane active">
-                  <p><span class="t-prompt">dev-mesh $</span> <span class="t-cmd">backstage-cli create --template=go-microservice</span></p>
-                  <p class="t-info">[07:51:02] Injecting modular Terraform manifests (AWS EKS VPC & IRSA)...</p>
-                  <p class="t-info">[07:51:03] Binding least-privilege IAM roles for service accounts...</p>
-                  <p class="t-info">[07:51:04] Auto-registering GitOps sync loop in ArgoCD...</p>
-                  <p class="t-info">[07:51:05] Provisioning KEDA auto-scaling metrics & Datadog monitors...</p>
-                  <p><span class="t-badge">GITOPS</span> <span class="t-success">✔ Cluster target: eks-prod-useast1 synced (revision: a4f91)</span></p>
-                  <p><span class="t-badge">HEALTH</span> <span class="t-cyan">✔ Canary route live at /healthz (200 OK)</span></p>
+                <!-- Pane 1: CloudPath / EarnWithDevOps Deterministic Grader -->
+                <div id="tab-eval" class="terminal-pane active">
+                  <p><span class="t-prompt">ewd-grader $</span> <span class="t-cmd">.venv/bin/pytest -q</span></p>
+                  <p class="t-info">[CLOUDPATH] Loading curriculum tracks: aws (33) · gcp (40) · bukka/kolo labs (24)</p>
+                  <p class="t-info">[TUTOR] LLM coaching active (Socratic hints only — grading path isolated)</p>
+                  <p class="t-info">[VERIFY] Checking real PR diff + AWS/GCP resource state via labkit scripts...</p>
+                  <p><span class="t-badge">GRADER</span> <span class="t-success">✔ 256 passed, 0 failed in 3.84s (deterministic check passed)</span></p>
+                  <p><span class="t-badge">GUARDRAIL</span> <span class="t-cyan">✔ Zero LLM involvement in pass/fail scoring</span></p>
                   <p style="margin-top: 10px; color: var(--accent-emerald); font-weight: 600;">
-                    ⚡ Provisioning complete in 4m 12s. Manual Jira ticketing eliminated (was 5 business days).
+                    ⚡ Delivered text-first over low-bandwidth connections at ewd.alamztech.com
                   </p>
                 </div>
 
-                <!-- Pane 2: K8s Triage -->
-                <div id="tab-k8s" class="terminal-pane">
-                  <p><span class="t-prompt">incident-oncall $</span> <span class="t-cmd">kubectl get pods -n core-banking --field-selector=status.phase!=Running</span></p>
-                  <p class="t-info">NAME                           READY   STATUS             RESTARTS   AGE</p>
-                  <p style="color: #f87171;">payment-gateway-7f89b-9x2pq    0/1     CrashLoopBackOff   4 (2m ago) 8m</p>
-                  <p><span class="t-prompt">incident-oncall $</span> <span class="t-cmd">k8s-triage diagnose payment-gateway-7f89b-9x2pq</span></p>
-                  <p class="t-info">[TRIAGE] Root cause isolated: ConnectionRefused on downstream RDS secret rotation.</p>
-                  <p class="t-info">[RUNBOOK] Executing verified non-mutating canary replay runbook #042...</p>
-                  <p class="t-success">✔ Zero downtime maintained. Runbook pushed to team knowledge base.</p>
+                <!-- Pane 2: MortemTrace Multi-Agent Triage -->
+                <div id="tab-agents" class="terminal-pane">
+                  <p><span class="t-prompt">mortemtrace $</span> <span class="t-cmd">POST /ingest kind=log service=api-gateway</span></p>
+                  <p class="t-info">[EDGE] Cloud Run ingest accepted (&lt;500ms) → published to Pub/Sub timeline</p>
+                  <p class="t-info">[FLEET] 11 specialized ADK agents fanning out across 4 read scopes</p>
+                  <p class="t-info">[MODEL ARMOR] Prompt-injection &amp; PII/secret sanitization verified</p>
+                  <p><span class="t-badge">SCOPE</span> <span class="t-accent">Data-layer Firestore enforcement: Eng / Support / Legal / Finance isolated</span></p>
+                  <p class="t-success">✔ Grounded incident timeline committed in 38s. Mutation gated to human PR.</p>
                 </div>
 
-                <!-- Pane 3: AI Audit Pipeline -->
-                <div id="tab-ai" class="terminal-pane">
-                  <p><span class="t-prompt">agentic-ops $</span> <span class="t-cmd">ai-incident-auditor correlate --since=15m</span></p>
-                  <p class="t-info">[AUDIT] Ingesting read-only streams: Datadog APM + CloudWatch + Pod Events</p>
-                  <p class="t-info">[CORRELATE] Error anomaly detected in egress NAT gateway packet drop (AZ-1a)</p>
-                  <p><span class="t-badge">GUARDRAIL</span> <span class="t-accent">Deterministic Policy: AI mutation locked. State changes require GitOps PR.</span></p>
-                  <p class="t-success">✔ Incident timeline generated in 42s. Shared to incident channel.</p>
+                <!-- Pane 3: IDP Scaffolder -->
+                <div id="tab-idp" class="terminal-pane">
+                  <p><span class="t-prompt">dev-mesh $</span> <span class="t-cmd">backstage-cli create --template=python-fastapi-service</span></p>
+                  <p class="t-info">[07:51:02] Injecting modular Terraform manifests (AWS EKS VPC &amp; IRSA)...</p>
+                  <p class="t-info">[07:51:03] Binding least-privilege IAM roles for service accounts...</p>
+                  <p class="t-info">[07:51:04] Auto-registering GitOps sync loop in ArgoCD...</p>
+                  <p class="t-info">[07:51:05] Provisioning KEDA auto-scaling metrics &amp; Datadog monitors...</p>
+                  <p><span class="t-badge">GITOPS</span> <span class="t-success">✔ Cluster target: eks-prod synced via ArgoCD</span></p>
+                  <p style="margin-top: 10px; color: var(--accent-emerald); font-weight: 600;">
+                    ⚡ Provisioning complete in &lt;5m. Manual Jira ticketing eliminated (was 5 business days).
+                  </p>
                 </div>
               </div>
             </div>
@@ -1446,42 +1507,42 @@
       <div class="container">
         <div class="metrics-grid">
           <div class="metric-card">
-            <div class="metric-val">&lt; 5 Mins</div>
-            <div class="metric-label">Developer Onboarding</div>
-            <div class="metric-sub">Reduced from 5 days using Backstage & Terraform templates</div>
+            <div class="metric-val">256 Tests</div>
+            <div class="metric-label">Deterministic AI Grading</div>
+            <div class="metric-sub">Automated pytest &amp; lab verification powering EarnWithDevOps</div>
           </div>
 
           <div class="metric-card">
-            <div class="metric-val">0 Tickets</div>
-            <div class="metric-label">Manual Provisioning Toil</div>
-            <div class="metric-sub">Self-service GitOps delivery eliminated ticket bottlenecks</div>
+            <div class="metric-val">&lt; 5 Mins</div>
+            <div class="metric-label">Developer Onboarding</div>
+            <div class="metric-sub">Reduced from 5 days using Backstage, Terraform &amp; ArgoCD</div>
           </div>
 
           <div class="metric-card">
             <div class="metric-val">-30%</div>
             <div class="metric-label">Runtime Regressions</div>
-            <div class="metric-sub">Automated Playwright integration pipelines before release</div>
+            <div class="metric-sub">Automated Playwright before/after bug-verification suites</div>
           </div>
 
           <div class="metric-card">
-            <div class="metric-val">FinOps</div>
-            <div class="metric-label">Cloud Spend Rightsizing</div>
-            <div class="metric-sub">Bent AWS/GCP cloud spend curves downward at scale</div>
+            <div class="metric-val">-85%</div>
+            <div class="metric-label">Backend Compute Cost</div>
+            <div class="metric-sub">Python serverless AWS Lambda migration &amp; multi-cloud FinOps</div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Systems Philosophy (Grounded in Buffer Culture & Mission) -->
+    <!-- Systems Philosophy -->
     <section id="philosophy" class="section">
       <div class="container">
         <div class="section-header">
           <div class="section-tag">
             <i class="fas fa-compass"></i> Engineering Principles
           </div>
-          <h2 class="section-title">How I Build Platforms & Infrastructure</h2>
+          <h2 class="section-title">How I Build Applied AI &amp; Systems</h2>
           <p class="section-subtitle">
-            Reliability and developer velocity are not opposing forces. When systems are designed with high trust, transparency, and self-service guardrails, engineering teams thrive asynchronously.
+            Demos only have to work once; production systems have to hold up under real users, tight budgets, and imperfect networks.
           </p>
         </div>
 
@@ -1489,45 +1550,146 @@
           <!-- Card 1 -->
           <div class="philosophy-card">
             <div class="philosophy-icon">
-              <i class="fas fa-layer-group"></i>
+              <i class="fas fa-shield-halved"></i>
             </div>
-            <h3>Infrastructure-as-a-Product</h3>
+            <h3>Deterministic Guardrails Over Blind Generation</h3>
             <p>
-              I treat internal software engineers as my primary customers. Rather than forcing developers to submit tickets or learn complex cloud abstractions, I build composable self-service developer platforms with sensible defaults and clear boundaries so product engineers can ship autonomously.
+              LLMs are great at coaching, synthesis, and triage—but grading, permissions, and state mutations belong in deterministic code. Whether enforcing data-layer read scopes in multi-agent workflows or validating real lab infrastructure via scripts, correctness is verified programmatically.
             </p>
           </div>
 
           <!-- Card 2 -->
           <div class="philosophy-card emerald">
             <div class="philosophy-icon">
-              <i class="fas fa-book-open"></i>
+              <i class="fas fa-wifi"></i>
             </div>
-            <h3>Async-First & Blameless Runbooks</h3>
+            <h3>Built for Low-Bandwidth &amp; Offline Reality</h3>
             <p>
-              True system reliability is about eliminating single points of failure. In distributed, high-context teams, a production incident isn't resolved until the runbook is documented, postmortems are shared blamelessly, and any on-call engineer can safely reproduce or mitigate the issue without heroics.
+              Software for global communities cannot assume fiber speeds or expensive GPUs. From text-first Telegram coaching to 100% offline quantized GGUF models on 8 GB laptops and 1 GB Android Go apps, real-world constraints shape the architecture from day one.
             </p>
           </div>
 
           <!-- Card 3 -->
           <div class="philosophy-card indigo">
             <div class="philosophy-icon">
-              <i class="fas fa-robot"></i>
+              <i class="fas fa-layer-group"></i>
             </div>
-            <h3>AI for Read-Only Toil; Deterministic GitOps for State</h3>
+            <h3>Infrastructure-as-a-Product</h3>
             <p>
-              AI agents excel at correlating logs, identifying metric anomalies across Datadog/CloudWatch, and summarizing incident timelines. But state mutation—such as <code>terraform apply</code> or IAM grants—must remain deterministic, peer-reviewed, and securely gated through GitOps.
+              I treat software engineers as primary customers. Through Backstage templates, modular Terraform, and declarative GitOps loops, teams ship securely without ticket queues, configuration drift, or bespoke cloud boilerplate.
             </p>
           </div>
 
           <!-- Card 4 -->
           <div class="philosophy-card amber">
             <div class="philosophy-icon">
-              <i class="fas fa-heart-pulse"></i>
+              <i class="fas fa-book-open"></i>
             </div>
-            <h3>Mission-Driven Platform Reliability</h3>
+            <h3>Maintainable &amp; Cost-Conscious Delivery</h3>
             <p>
-              When a platform serves thousands of small business owners and creators whose income depends on their scheduled publishing and analytics, uptime isn't an abstract metric—it directly protects someone's livelihood. Systems must be stable, observable, and built for intentional, long-term health.
+              Every system—whether an AI assistant or a Kubernetes cluster—needs clear evaluation rubrics, spend caps, blameless runbooks, and clean repository documentation so teams can own and extend it independently.
             </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Applied AI Systems Showcase -->
+    <section id="ai-systems" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-tag">
+            <i class="fas fa-robot"></i> Applied AI &amp; Social Impact
+          </div>
+          <h2 class="section-title">Featured Applied AI Systems</h2>
+          <p class="section-subtitle">
+            Production and prototype AI products engineered at Alamz Tech across technical education, public health, incident response, and local-language edge inference.
+          </p>
+        </div>
+
+        <div class="creator-grid">
+          <div class="creator-card">
+            <div class="creator-card-top">
+              <div class="creator-type">
+                <i class="fas fa-terminal"></i> EdTech AI · Live
+              </div>
+              <h3>EarnWithDevOps &amp; CloudPath</h3>
+              <p>
+                AI-assisted cloud and DevOps apprenticeship platform featuring an embedded Socratic AI tutor across 24 GCP and AWS tasks, isolated sandbox environments, and a deterministic grading engine (256 pytest checks, CLI verification, GitHub API checks—never LLM-graded).
+              </p>
+              <div class="exp-tags" style="margin-top: 12px;">
+                <span class="exp-tag">Python</span>
+                <span class="exp-tag">AI Tutor</span>
+                <span class="exp-tag">Deterministic Grading</span>
+                <span class="exp-tag">GCP &amp; AWS</span>
+              </div>
+            </div>
+            <a href="https://ewd.alamztech.com" target="_blank" class="creator-link">
+              Explore ewd.alamztech.com <i class="fas fa-arrow-right"></i>
+            </a>
+          </div>
+
+          <div class="creator-card">
+            <div class="creator-card-top">
+              <div class="creator-type">
+                <i class="fas fa-heart-pulse"></i> Public Health AI · Open Source
+              </div>
+              <h3>NextStep</h3>
+              <p>
+                Privacy-preserving HIV prevention and youth-friendly clinic referral assistant for young women (15–24) in Nigeria. Engineered with strict safety boundaries (never diagnoses or prescribes), encrypted local state, anonymous QR session mode, and partner-clinic dashboards.
+              </p>
+              <div class="exp-tags" style="margin-top: 12px;">
+                <span class="exp-tag">Python</span>
+                <span class="exp-tag">FastAPI</span>
+                <span class="exp-tag">Flutter</span>
+                <span class="exp-tag">Safety Guardrails</span>
+              </div>
+            </div>
+            <a href="https://github.com/alamz-tech/nextstep" target="_blank" class="creator-link">
+              View on GitHub <i class="fas fa-arrow-right"></i>
+            </a>
+          </div>
+
+          <div class="creator-card">
+            <div class="creator-card-top">
+              <div class="creator-type">
+                <i class="fas fa-diagram-project"></i> Multi-Agent &amp; Multimodal AI
+              </div>
+              <h3>MortemTrace &amp; Fairgrade</h3>
+              <p>
+                <strong>MortemTrace:</strong> 11-agent on-call incident triage fleet on Cloud Run (Vertex AI Gemini/Gemma, Pub/Sub) with data-layer scope enforcement and Model Armor guardrails. <strong>Fairgrade:</strong> Multimodal vision grading and measurement app (Claude &amp; Gemini) with structured outputs and daily AI spend caps.
+              </p>
+              <div class="exp-tags" style="margin-top: 12px;">
+                <span class="exp-tag">Python &amp; TypeScript</span>
+                <span class="exp-tag">Vertex AI / Claude</span>
+                <span class="exp-tag">Cloud Run</span>
+                <span class="exp-tag">Model Armor</span>
+              </div>
+            </div>
+            <a href="https://github.com/alamz-tech/mortemtrace" target="_blank" class="creator-link">
+              View MortemTrace <i class="fas fa-arrow-right"></i>
+            </a>
+          </div>
+
+          <div class="creator-card">
+            <div class="creator-card-top">
+              <div class="creator-type">
+                <i class="fas fa-microchip"></i> Edge &amp; Multilingual AI
+              </div>
+              <h3>Offline SME Copilot, Sovereign K8s &amp; Ètò</h3>
+              <p>
+                Quantized Q4_K_M GGUF Nigerian SME copilot running 100% offline on 8 GB CPU-only laptops; Yorùbá QLoRA model deployment on resource-constrained Kubernetes; voice/text terminal Hausa tutor; and offline-first React Native civic reporting app (Ètò) for 1 GB Android Go devices.
+              </p>
+              <div class="exp-tags" style="margin-top: 12px;">
+                <span class="exp-tag">llama.cpp</span>
+                <span class="exp-tag">LoRA &amp; GGUF</span>
+                <span class="exp-tag">Yorùbá &amp; Hausa</span>
+                <span class="exp-tag">Offline-First</span>
+              </div>
+            </div>
+            <a href="https://github.com/husseinalamutu/adtc-2026-submission" target="_blank" class="creator-link">
+              View SME Copilot <i class="fas fa-arrow-right"></i>
+            </a>
           </div>
         </div>
       </div>
@@ -1631,7 +1793,7 @@
           </div>
           <h2 class="section-title">Professional Experience</h2>
           <p class="section-subtitle">
-            A history of building resilient cloud systems, driving GitOps adoption, and mentoring engineering teams.
+            4+ years shipping production Python &amp; TypeScript software, applied AI systems with deterministic evaluations, and resilient cloud platforms.
           </p>
         </div>
 
@@ -1640,15 +1802,15 @@
           <div class="exp-item">
             <div class="exp-top">
               <div class="exp-role-company">
-                <h3 class="exp-role">Founder & Principal Infrastructure Engineer</h3>
+                <h3 class="exp-role">Applied AI &amp; Systems Engineer</h3>
                 <div class="exp-company-badge">
                   <span class="exp-company">Alamz Tech</span>
-                  <span class="exp-badge">Full-time</span>
+                  <span class="exp-badge">Remote</span>
                 </div>
               </div>
               <div class="exp-date-loc">
                 <span>Jan 2026 – Present</span>
-                <span>Abuja, Nigeria (Remote)</span>
+                <span>Nigeria (Remote)</span>
               </div>
             </div>
 
@@ -1656,52 +1818,52 @@
               <li>
                 <i class="fas fa-angle-right"></i>
                 <div>
-                  <strong>Cloud Engineering & Orchestration:</strong> Deployed production-grade, highly available container workloads using Amazon Elastic Kubernetes Service (EKS), orchestrating microservices with Helm charts, and building auto-scaling triggers using Kubernetes Event-driven Autoscaling (KEDA).
+                  <strong>EarnWithDevOps &amp; CloudPath (<a href="https://ewd.alamztech.com" target="_blank" style="color: var(--accent-cyan); text-decoration: none;">ewd.alamztech.com</a>):</strong> Engineered an AI-assisted cloud and DevOps apprenticeship platform and Telegram coaching system featuring an embedded AI tutor across 24 GCP and AWS tasks, isolated cloud lab environments, and a deterministic grading engine (256 automated pytest tests, verification scripts, and GitHub API checks—without relying on an LLM for pass/fail scoring), built text-first for low-bandwidth mobile connections.
                 </div>
               </li>
               <li>
                 <i class="fas fa-angle-right"></i>
                 <div>
-                  <strong>Toil Reduction via AI:</strong> Built and automated advanced infrastructure pipelines utilizing modern AI agents to accelerate debugging workflows, safely handle non-mutating system audits, and generate production-grade systems documentation built to stand up during critical incident responses.
+                  <strong>NextStep (<a href="https://github.com/alamz-tech/nextstep" target="_blank" style="color: var(--accent-cyan); text-decoration: none;">alamz-tech/nextstep</a>):</strong> Built an open-source, privacy-preserving HIV prevention and youth-friendly clinic referral assistant for young women (ages 15–24) in Nigeria with strict AI safety guardrails (non-diagnostic scope, anonymous QR session mode, encrypted local storage, and facilitator/clinic referral dashboards).
                 </div>
               </li>
               <li>
                 <i class="fas fa-angle-right"></i>
                 <div>
-                  <strong>Platform Economics & Rightsizing:</strong> Implemented data-driven visibility structures across AWS, GCP, and Datadog, applying granular FinOps rightsizing practices that allowed system performance to scale linearly while bending the cloud spend curve down.
+                  <strong>MortemTrace &amp; Fairgrade:</strong> Built an 11-agent on-call incident triage fleet on Cloud Run with data-layer read-scope enforcement and Model Armor prompt-injection/PII guardrails, plus a multimodal AI condition-grading and measurement web app using structured outputs, per-IP rate limiting, and daily AI spend caps.
                 </div>
               </li>
               <li>
                 <i class="fas fa-angle-right"></i>
                 <div>
-                  <strong>Tech Ecosystem Creation:</strong> Founded and engineered <strong>EarnWithDevOps</strong> (<a href="https://ewd.alamztech.com" target="_blank" style="color: var(--accent-cyan); text-decoration: none;">ewd.alamztech.com</a>), an interactive learning platform that uses isolated container sandboxes and automated terminal grading to scale global DevOps and cloud engineering talent.
+                  <strong>Low-Resource &amp; Local-Language AI:</strong> Fine-tuned and quantized localized LLMs—including an offline Yorùbá LoRA deployment on resource-constrained Kubernetes and a quantized GGUF Nigerian SME copilot running 100% offline on 8 GB CPU-only laptops—alongside a terminal voice/text Hausa tutor and the offline-first Ètò Android Go civic reporting app.
                 </div>
               </li>
             </ul>
 
             <div class="exp-tags">
-              <span class="exp-tag">AWS EKS</span>
-              <span class="exp-tag">KEDA</span>
-              <span class="exp-tag">Helm</span>
-              <span class="exp-tag">Agentic AI Pipelines</span>
-              <span class="exp-tag">FinOps</span>
-              <span class="exp-tag">Datadog</span>
-              <span class="exp-tag">Docker Sandboxes</span>
+              <span class="exp-tag">Python</span>
+              <span class="exp-tag">FastAPI</span>
+              <span class="exp-tag">TypeScript</span>
+              <span class="exp-tag">Multi-Agent &amp; Evals</span>
+              <span class="exp-tag">Claude &amp; Vertex AI</span>
+              <span class="exp-tag">llama.cpp / LoRA</span>
+              <span class="exp-tag">Safety Guardrails</span>
             </div>
           </div>
 
-          <!-- Analogue Shifts -->
+          <!-- Analogue Shifts (Senior) -->
           <div class="exp-item">
             <div class="exp-top">
               <div class="exp-role-company">
-                <h3 class="exp-role">DevOps Engineer / Infrastructure Engineer</h3>
+                <h3 class="exp-role">Senior DevOps Engineer</h3>
                 <div class="exp-company-badge">
                   <span class="exp-company">Analogue Shifts</span>
                   <span class="exp-badge">Full-time</span>
                 </div>
               </div>
               <div class="exp-date-loc">
-                <span>Jul 2022 – Aug 2026</span>
+                <span>Feb 2025 – Jun 2026</span>
                 <span>Lagos, Nigeria (Remote)</span>
               </div>
             </div>
@@ -1710,31 +1872,13 @@
               <li>
                 <i class="fas fa-angle-right"></i>
                 <div>
-                  <strong>Infrastructure-as-a-Product:</strong> Designed and architected an internal self-service developer platform using Backstage, Terraform, and ArgoCD that completely eliminated manual ticketing workflows. Authored composable software templates that scaffolded microservice repositories, injected modular Terraform manifests, and auto-registered GitOps sync loops, reducing developer onboarding cycle time from 5 days to under 5 minutes.
+                  <strong>Self-Service Developer Platform:</strong> Designed and built an internal developer platform using Backstage, Terraform, and ArgoCD that scaffolded microservice repositories, generated modular Terraform manifests, and auto-registered GitOps sync pipelines—cutting developer onboarding time from 5 days to under 5 minutes and eliminating manual provisioning tickets.
                 </div>
               </li>
               <li>
                 <i class="fas fa-angle-right"></i>
                 <div>
-                  <strong>Production GitOps Delivery:</strong> Maintained day-to-day platform reliability for distributed applications, transitioning legacy delivery systems into automated GitHub Actions and GitOps architectures with zero-downtime rollback pipelines.
-                </div>
-              </li>
-              <li>
-                <i class="fas fa-angle-right"></i>
-                <div>
-                  <strong>Kubernetes Cluster Stability:</strong> Managed multi-tenant Kubernetes operations, drafting scalable Helm charts, optimizing resource quotas, and driving progressive deployment strategies to minimize drift across production, staging, and development loops.
-                </div>
-              </li>
-              <li>
-                <i class="fas fa-angle-right"></i>
-                <div>
-                  <strong>Incident Management Lifecycle:</strong> Handled distributed on-call shifts, taking point on live service disruptions, orchestrating rapid mitigations via incident.io/PagerDuty, and standardizing postmortem runbooks to eliminate repeating root causes and eradicate operational single points of failure.
-                </div>
-              </li>
-              <li>
-                <i class="fas fa-angle-right"></i>
-                <div>
-                  <strong>Automated Pipeline Testing:</strong> Constructed end-to-end integration and automated test workflows (including Playwright setups), reducing post-deployment runtime regression failures by 30%.
+                  <strong>Production Kubernetes &amp; FinOps:</strong> Deployed and operated multi-tenant container workloads on AWS EKS with Helm, Argo Rollouts, and KEDA event-driven autoscaling while applying FinOps cost rightsizing across AWS, GCP, and observability tooling.
                 </div>
               </li>
             </ul>
@@ -1742,12 +1886,10 @@
             <div class="exp-tags">
               <span class="exp-tag">Backstage IDP</span>
               <span class="exp-tag">Terraform</span>
-              <span class="exp-tag">ArgoCD</span>
-              <span class="exp-tag">Kubernetes</span>
-              <span class="exp-tag">GitHub Actions</span>
-              <span class="exp-tag">Playwright</span>
-              <span class="exp-tag">incident.io</span>
-              <span class="exp-tag">PagerDuty</span>
+              <span class="exp-tag">ArgoCD &amp; Rollouts</span>
+              <span class="exp-tag">AWS EKS</span>
+              <span class="exp-tag">KEDA</span>
+              <span class="exp-tag">FinOps</span>
             </div>
           </div>
 
@@ -1755,7 +1897,7 @@
           <div class="exp-item">
             <div class="exp-top">
               <div class="exp-role-company">
-                <h3 class="exp-role">AI Trainer & Software Specialist</h3>
+                <h3 class="exp-role">AI Trainer &amp; Software Engineering Specialist</h3>
                 <div class="exp-company-badge">
                   <span class="exp-company">Turing</span>
                   <span class="exp-badge contract">Contract</span>
@@ -1771,22 +1913,69 @@
               <li>
                 <i class="fas fa-angle-right"></i>
                 <div>
-                  <strong>Adversarial Agent Evaluation:</strong> Evaluated, stress-tested, and optimized AI-generated code outputs and reasoning models targeting highly complex software engineering and platform architecture prompt patterns.
+                  <strong>Python &amp; JavaScript AI Training:</strong> Authored production-grade Python and JavaScript code solutions for curated engineering prompts to produce high-signal supervised training and evaluation data for coding and reasoning LLMs.
                 </div>
               </li>
               <li>
                 <i class="fas fa-angle-right"></i>
                 <div>
-                  <strong>Technical Code Auditing:</strong> Conducted fine-grained evaluations of model explanations regarding cloud architecture, isolating subtle factual errors, tracking security misconfigurations, and validating code correctness.
+                  <strong>Playwright End-to-End Automation:</strong> Built Playwright UI automation suites for before-and-after bug verification—reproducing pre-fix defects and validating post-fix UI behavior across GitHub pull requests—reducing recurring failures by 30%.
+                </div>
+              </li>
+              <li>
+                <i class="fas fa-angle-right"></i>
+                <div>
+                  <strong>Code &amp; Model Evaluation:</strong> Audited AI-generated code and cloud architecture explanations for correctness, efficiency, and security misconfigurations; served as technical point of contact and authored internal troubleshooting runbooks.
                 </div>
               </li>
             </ul>
 
             <div class="exp-tags">
-              <span class="exp-tag">Adversarial Evaluation</span>
-              <span class="exp-tag">Cloud Architecture Auditing</span>
-              <span class="exp-tag">LLM Reasoning</span>
-              <span class="exp-tag">Security Analysis</span>
+              <span class="exp-tag">Python</span>
+              <span class="exp-tag">JavaScript</span>
+              <span class="exp-tag">Playwright</span>
+              <span class="exp-tag">LLM Training Data</span>
+              <span class="exp-tag">Code Evaluation</span>
+            </div>
+          </div>
+
+          <!-- Analogue Shifts (DevOps Engineer) -->
+          <div class="exp-item">
+            <div class="exp-top">
+              <div class="exp-role-company">
+                <h3 class="exp-role">DevOps Engineer</h3>
+                <div class="exp-company-badge">
+                  <span class="exp-company">Analogue Shifts</span>
+                  <span class="exp-badge">Full-time</span>
+                </div>
+              </div>
+              <div class="exp-date-loc">
+                <span>Jul 2022 – Mar 2024</span>
+                <span>Abuja &amp; Lagos, Nigeria</span>
+              </div>
+            </div>
+
+            <ul class="exp-points">
+              <li>
+                <i class="fas fa-angle-right"></i>
+                <div>
+                  <strong>CI/CD &amp; AI-Assisted Workflows:</strong> Built isolated per-PR staging environments and GitHub Actions delivery pipelines, integrating AI tooling to remove repetitive operational toil and accelerate release cycles.
+                </div>
+              </li>
+              <li>
+                <i class="fas fa-angle-right"></i>
+                <div>
+                  <strong>Reliability &amp; Observability:</strong> Owned on-call rotations and incident management (PagerDuty, incident.io), managed production Kubernetes clusters and Helm charts, and maintained cost-conscious Datadog logging and metrics observability.
+                </div>
+              </li>
+            </ul>
+
+            <div class="exp-tags">
+              <span class="exp-tag">Kubernetes</span>
+              <span class="exp-tag">Helm</span>
+              <span class="exp-tag">GitHub Actions</span>
+              <span class="exp-tag">Datadog</span>
+              <span class="exp-tag">PagerDuty &amp; incident.io</span>
             </div>
           </div>
 
@@ -1794,10 +1983,10 @@
           <div class="exp-item">
             <div class="exp-top">
               <div class="exp-role-company">
-                <h3 class="exp-role">Software Engineer Intern</h3>
+                <h3 class="exp-role">Software Engineer</h3>
                 <div class="exp-company-badge">
-                  <span class="exp-company">Golden Ox Partners Limited</span>
-                  <span class="exp-badge internship">Internship</span>
+                  <span class="exp-company">GoldenOx Partners Limited</span>
+                  <span class="exp-badge contract">Contract</span>
                 </div>
               </div>
               <div class="exp-date-loc">
@@ -1810,95 +1999,71 @@
               <li>
                 <i class="fas fa-angle-right"></i>
                 <div>
-                  Developed backend software, maintained database schemas, and structured robust APIs with extreme focus on architectural scalability, maintainability, and production deployment readiness.
+                  <strong>Backend APIs &amp; Serverless Migration:</strong> Built and maintained 30+ RESTful APIs in Python (Flask, FastAPI) and upgraded mobile backend services to serverless AWS Lambda, cutting compute costs by 85%.
                 </div>
               </li>
-            </ul>
-
-            <div class="exp-tags">
-              <span class="exp-tag">Backend APIs</span>
-              <span class="exp-tag">Database Schemas</span>
-              <span class="exp-tag">Deployment Pipelines</span>
-            </div>
-          </div>
-
-          <!-- Stellar Technologies -->
-          <div class="exp-item">
-            <div class="exp-top">
-              <div class="exp-role-company">
-                <h3 class="exp-role">Software Engineer Intern</h3>
-                <div class="exp-company-badge">
-                  <span class="exp-company">Stellar Technologies and Media</span>
-                  <span class="exp-badge internship">Internship</span>
-                </div>
-              </div>
-              <div class="exp-date-loc">
-                <span>Aug 2020 – Oct 2020</span>
-                <span>Abuja, Nigeria</span>
-              </div>
-            </div>
-
-            <ul class="exp-points">
               <li>
                 <i class="fas fa-angle-right"></i>
                 <div>
-                  Supported engineering teams in prototyping web services, assisting with code reviews, and configuring automated testing suites.
+                  <strong>Infrastructure &amp; Security:</strong> Automated cloud infrastructure provisioning with Terraform, built Python monitoring tools, and conducted security audits to identify and resolve critical vulnerabilities.
                 </div>
               </li>
             </ul>
 
             <div class="exp-tags">
-              <span class="exp-tag">Web Services</span>
-              <span class="exp-tag">Testing</span>
+              <span class="exp-tag">Python</span>
+              <span class="exp-tag">FastAPI &amp; Flask</span>
+              <span class="exp-tag">AWS Lambda</span>
+              <span class="exp-tag">Terraform</span>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Public Creator, Open Source & Community (Buffer Alignment) -->
+    <!-- Public Creator, Speaking & Community -->
     <section id="creator" class="section">
       <div class="container">
         <div class="section-header">
           <div class="section-tag">
-            <i class="fas fa-bullhorn"></i> Public Creator & Community
+            <i class="fas fa-bullhorn"></i> Community &amp; Technical Sharing
           </div>
-          <h2 class="section-title">Sharing Knowledge in Public</h2>
+          <h2 class="section-title">Speaking, Writing &amp; Mentorship</h2>
           <p class="section-subtitle">
-            I believe strongly in learning in public, demystifying distributed systems, and building educational tools that help the global developer community master real-world production engineering.
+            Sharing practical engineering lessons through live debugging talks, technical guides, and hands-on mentorship programs.
           </p>
         </div>
 
         <div class="creator-grid">
-          <!-- Item 1: EarnWithDevOps -->
+          <!-- Item 1: Alamz Tech Studio -->
           <div class="creator-card">
             <div class="creator-card-top">
               <div class="creator-type">
-                <i class="fas fa-terminal"></i> Platform & Product
+                <i class="fas fa-cubes"></i> Studio &amp; Products
               </div>
-              <h3>EarnWithDevOps</h3>
+              <h3>Alamz Tech &amp; EarnWithDevOps</h3>
               <p>
-                An interactive hands-on learning platform that uses isolated container sandboxes and automated terminal grading to train engineers on production incident response, CI/CD pipelines, and cloud infrastructure.
+                Building applied AI software for technical education and food security—from live text-first cloud coaching on Telegram and web to AgriYield telemetry and offline local-language models.
               </p>
             </div>
-            <a href="https://ewd.alamztech.com" target="_blank" class="creator-link">
-              Explore ewd.alamztech.com <i class="fas fa-arrow-right"></i>
+            <a href="https://alamztech.com" target="_blank" class="creator-link">
+              Explore alamztech.com <i class="fas fa-arrow-right"></i>
             </a>
           </div>
 
-          <!-- Item 2: k8s-triage -->
+          <!-- Item 2: Technical Writing -->
           <div class="creator-card">
             <div class="creator-card-top">
               <div class="creator-type">
-                <i class="fab fa-github"></i> Open Source
+                <i class="fas fa-pen-nib"></i> Technical Writing
               </div>
-              <h3>k8s-triage</h3>
+              <h3>DEV Community Articles</h3>
               <p>
-                An open-source hands-on repository providing misconfigured Kubernetes workload scenarios and manifests designed to teach engineers how to debug broken clusters through first-principles observability.
+                Published practical technical walkthroughs covering Terraform automation, GitHub Actions workflows, cloud deployments, and systems troubleshooting for fellow engineers.
               </p>
             </div>
-            <a href="https://github.com/husseinalamutu/k8s-triage" target="_blank" class="creator-link">
-              View on GitHub <i class="fas fa-arrow-right"></i>
+            <a href="https://dev.to/husseinalamutu" target="_blank" class="creator-link">
+              Read on dev.to <i class="fas fa-arrow-right"></i>
             </a>
           </div>
 
@@ -1910,11 +2075,11 @@
               </div>
               <h3>"The Pod That Won't Start: Debugging Kubernetes Live"</h3>
               <p>
-                Speaker at DevFest Abuja. Instead of standard slide decks, this masterclass features live-debugging broken Kubernetes clusters on-stage alongside attendees to demonstrate real production triage techniques.
+                Speaker at DevFest Abuja 2026. Instead of standard slide decks, this session featured live-debugging broken Kubernetes clusters on-stage alongside attendees to demonstrate real production triage techniques.
               </p>
             </div>
             <a href="https://linkedin.com/in/hussein-alamutu" target="_blank" class="creator-link">
-              Read Speaking Recap <i class="fas fa-arrow-right"></i>
+              Connect on LinkedIn <i class="fas fa-arrow-right"></i>
             </a>
           </div>
 
@@ -1924,13 +2089,13 @@
               <div class="creator-type">
                 <i class="fas fa-graduation-cap"></i> Community Mentorship
               </div>
-              <h3>KCNA & CKAD Cohort Mentorship</h3>
+              <h3>KCNA &amp; CKAD Cohort Mentorship</h3>
               <p>
-                Mentored cohorts of engineers preparing for the Kubernetes and Cloud Native Associate (KCNA) and Certified Kubernetes Application Developer (CKAD) certifications, focusing on practical terminal muscle memory over rote test memorization.
+                Mentored cohorts of engineers preparing for the Kubernetes and Cloud Native Associate (KCNA) and Certified Kubernetes Application Developer (CKAD) certifications, focusing on practical terminal muscle memory over rote memorization.
               </p>
             </div>
-            <a href="https://linkedin.com/in/hussein-alamutu" target="_blank" class="creator-link">
-              Connect on LinkedIn <i class="fas fa-arrow-right"></i>
+            <a href="https://ewd.alamztech.com" target="_blank" class="creator-link">
+              See EarnWithDevOps <i class="fas fa-arrow-right"></i>
             </a>
           </div>
         </div>
@@ -1944,27 +2109,74 @@
           <div class="section-tag">
             <i class="fas fa-microchip"></i> Technical Toolkit
           </div>
-          <h2 class="section-title">Skills & Technologies</h2>
+          <h2 class="section-title">Skills &amp; Technologies</h2>
           <p class="section-subtitle">
-            Tools, protocols, and architectural paradigms I use daily to build and maintain high-reliability cloud platforms.
+            Languages, AI evaluation tooling, and cloud infrastructure technologies used across production systems.
           </p>
         </div>
 
         <div class="skills-categories">
-          <!-- Cloud & Infra -->
+          <!-- Languages & Frameworks -->
+          <div class="skill-cat-card">
+            <div class="skill-cat-header">
+              <i class="fas fa-code"></i>
+              <span>Languages &amp; Frameworks</span>
+            </div>
+            <div class="skill-pills">
+              <span class="skill-pill">Python</span>
+              <span class="skill-pill">TypeScript</span>
+              <span class="skill-pill">JavaScript</span>
+              <span class="skill-pill">FastAPI &amp; Flask</span>
+              <span class="skill-pill">SQL</span>
+              <span class="skill-pill">Flutter &amp; React Native</span>
+              <span class="skill-pill">Bash &amp; Shell</span>
+            </div>
+          </div>
+
+          <!-- Applied AI & Evaluation -->
+          <div class="skill-cat-card">
+            <div class="skill-cat-header">
+              <i class="fas fa-brain"></i>
+              <span>Applied AI &amp; Evaluation</span>
+            </div>
+            <div class="skill-pills">
+              <span class="skill-pill">LLM Structured Outputs</span>
+              <span class="skill-pill">RAG &amp; Multi-Agent Systems</span>
+              <span class="skill-pill">Deterministic Grading</span>
+              <span class="skill-pill">AI Safety Guardrails</span>
+              <span class="skill-pill">Claude &amp; Vertex AI</span>
+              <span class="skill-pill">LoRA &amp; GGUF (llama.cpp)</span>
+            </div>
+          </div>
+
+          <!-- Testing & Automation -->
+          <div class="skill-cat-card">
+            <div class="skill-cat-header">
+              <i class="fas fa-vial-circle-check"></i>
+              <span>Testing &amp; CI/CD</span>
+            </div>
+            <div class="skill-pills">
+              <span class="skill-pill">Playwright E2E</span>
+              <span class="skill-pill">pytest</span>
+              <span class="skill-pill">GitHub Actions</span>
+              <span class="skill-pill">Integration Testing</span>
+              <span class="skill-pill">Automated Release Gates</span>
+              <span class="skill-pill">Git</span>
+            </div>
+          </div>
+
+          <!-- Cloud & Infrastructure -->
           <div class="skill-cat-card">
             <div class="skill-cat-header">
               <i class="fas fa-cloud"></i>
-              <span>Cloud & Infrastructure</span>
+              <span>Cloud &amp; Data</span>
             </div>
             <div class="skill-pills">
-              <span class="skill-pill">AWS (EKS, EC2, S3)</span>
-              <span class="skill-pill">AWS IAM & IRSA</span>
-              <span class="skill-pill">SQS & SNS</span>
-              <span class="skill-pill">CloudFront & ECR</span>
-              <span class="skill-pill">Google Cloud (GCP)</span>
+              <span class="skill-pill">AWS (EKS, Lambda, IAM, S3)</span>
+              <span class="skill-pill">GCP (Cloud Run, Pub/Sub)</span>
+              <span class="skill-pill">Firestore &amp; PostgreSQL</span>
+              <span class="skill-pill">Redis</span>
               <span class="skill-pill">Cloudflare Zero Trust</span>
-              <span class="skill-pill">Cloudflare DNS & Workers</span>
             </div>
           </div>
 
@@ -1972,78 +2184,31 @@
           <div class="skill-cat-card">
             <div class="skill-cat-header">
               <i class="fas fa-dharmachakra"></i>
-              <span>Orchestration & GitOps</span>
+              <span>Orchestration &amp; GitOps</span>
             </div>
             <div class="skill-pills">
               <span class="skill-pill">Kubernetes (EKS)</span>
-              <span class="skill-pill">Helm Charts</span>
-              <span class="skill-pill">ArgoCD</span>
-              <span class="skill-pill">Argo Rollouts</span>
-              <span class="skill-pill">KEDA Autoscaling</span>
+              <span class="skill-pill">Docker</span>
+              <span class="skill-pill">Terraform</span>
+              <span class="skill-pill">ArgoCD &amp; Rollouts</span>
               <span class="skill-pill">Backstage (IDP)</span>
-              <span class="skill-pill">Multi-Tenant Clusters</span>
+              <span class="skill-pill">Helm &amp; KEDA</span>
             </div>
           </div>
 
-          <!-- IaC & Networking -->
-          <div class="skill-cat-card">
-            <div class="skill-cat-header">
-              <i class="fas fa-code-branch"></i>
-              <span>Infrastructure as Code</span>
-            </div>
-            <div class="skill-pills">
-              <span class="skill-pill">Terraform (Modular)</span>
-              <span class="skill-pill">Multi-Account IaC</span>
-              <span class="skill-pill">OctoDNS (DNS-as-Code)</span>
-              <span class="skill-pill">VPC Peering & Transit</span>
-              <span class="skill-pill">Docker & Containerd</span>
-            </div>
-          </div>
-
-          <!-- Observability & Incident -->
+          <!-- Observability & Incidents -->
           <div class="skill-cat-card">
             <div class="skill-cat-header">
               <i class="fas fa-chart-area"></i>
-              <span>Observability & Incidents</span>
+              <span>Observability &amp; Incidents</span>
             </div>
             <div class="skill-pills">
-              <span class="skill-pill">Datadog (APM & Logs)</span>
-              <span class="skill-pill">Sentry</span>
+              <span class="skill-pill">Datadog (APM &amp; Logs)</span>
+              <span class="skill-pill">Model Armor</span>
               <span class="skill-pill">incident.io</span>
               <span class="skill-pill">PagerDuty</span>
               <span class="skill-pill">Blameless Postmortems</span>
               <span class="skill-pill">FinOps Rightsizing</span>
-            </div>
-          </div>
-
-          <!-- CI/CD & Testing -->
-          <div class="skill-cat-card">
-            <div class="skill-cat-header">
-              <i class="fas fa-vial-circle-check"></i>
-              <span>CI/CD & Automation</span>
-            </div>
-            <div class="skill-pills">
-              <span class="skill-pill">GitHub Actions</span>
-              <span class="skill-pill">Self-Hosted Runners</span>
-              <span class="skill-pill">Playwright Testing</span>
-              <span class="skill-pill">Integration Testing</span>
-              <span class="skill-pill">Automated Release Gates</span>
-            </div>
-          </div>
-
-          <!-- Languages & Runtimes -->
-          <div class="skill-cat-card">
-            <div class="skill-cat-header">
-              <i class="fas fa-code"></i>
-              <span>Languages & Data</span>
-            </div>
-            <div class="skill-pills">
-              <span class="skill-pill">Python</span>
-              <span class="skill-pill">Bash & Shell</span>
-              <span class="skill-pill">TypeScript / Node.js</span>
-              <span class="skill-pill">REST & GraphQL APIs</span>
-              <span class="skill-pill">Redis</span>
-              <span class="skill-pill">MongoDB</span>
             </div>
           </div>
         </div>
@@ -2051,19 +2216,27 @@
         <!-- Education & Certifications -->
         <div class="credentials-grid">
           <div class="credential-card">
-            <h4><i class="fas fa-certificate"></i> Certifications & Training</h4>
+            <h4><i class="fas fa-certificate"></i> Certifications</h4>
             <ul class="credential-list">
               <li>
                 <i class="fas fa-check-circle"></i>
-                <div><strong>Google Associate Cloud Engineer (ACE)</strong> – Google Cloud</div>
+                <div><strong>Claude Certified Architect – Professional</strong> – Anthropic</div>
+              </li>
+              <li>
+                <i class="fas fa-check-circle"></i>
+                <div><strong>Claude Certified Developer – Professional</strong> – Anthropic</div>
+              </li>
+              <li>
+                <i class="fas fa-check-circle"></i>
+                <div><strong>Google Cloud Certified: Generative AI Leader</strong> – Google Cloud</div>
+              </li>
+              <li>
+                <i class="fas fa-check-circle"></i>
+                <div><strong>Google Cloud Certified: Associate Cloud Engineer (ACE)</strong> – Google Cloud</div>
               </li>
               <li>
                 <i class="fas fa-check-circle"></i>
                 <div><strong>Microsoft Certified: Azure Fundamentals</strong> – Microsoft</div>
-              </li>
-              <li>
-                <i class="fas fa-check-circle"></i>
-                <div><strong>Advanced Business Foundations</strong> – Nexford University</div>
               </li>
             </ul>
           </div>
@@ -2074,15 +2247,15 @@
               <li>
                 <i class="fas fa-check-circle"></i>
                 <div>
-                  <strong>BEng, Computer Engineering</strong><br>
-                  <span style="color: var(--text-muted); font-size: 0.85rem;">University of Ilorin, Nigeria (Graduated)</span>
+                  <strong>B.Eng., Computer Engineering</strong><br>
+                  <span style="color: var(--text-muted); font-size: 0.85rem;">University of Ilorin, Nigeria</span>
                 </div>
               </li>
               <li>
                 <i class="fas fa-check-circle"></i>
                 <div>
-                  <strong>Lifelong Learning in Public</strong><br>
-                  <span style="color: var(--text-muted); font-size: 0.85rem;">Active contributor to cloud-native open source & hands-on workshops</span>
+                  <strong>Technical Writing &amp; Mentorship</strong><br>
+                  <span style="color: var(--text-muted); font-size: 0.85rem;">DevFest Abuja Speaker, KCNA/CKAD Mentor &amp; DEV Community Author</span>
                 </div>
               </li>
             </ul>
@@ -2095,9 +2268,9 @@
     <section id="contact" class="section">
       <div class="container">
         <div class="contact-card">
-          <h2>Let's Build Resilient Systems Together</h2>
+          <h2>Let's Build Impactful, Reliable Systems</h2>
           <p>
-            Whether you are building an async-first developer platform, looking for a senior platform engineer who treats internal teams as customers, or scaling reliable cloud infrastructure.
+            Interested in applied AI systems with strict evaluations and safety guardrails, low-bandwidth engineering, or resilient cloud platforms? Let's connect.
           </p>
 
           <div class="contact-actions">
@@ -2130,11 +2303,12 @@
     <div class="container">
       <div class="footer-inner">
         <div>
-          © 2026 Hussein Alamutu · Senior Infrastructure & Platform Engineer
+          © 2026 Hussein Alamutu · Applied AI &amp; Systems Engineer
         </div>
         <div class="footer-links">
           <a href="https://github.com/husseinalamutu" target="_blank"><i class="fab fa-github"></i> GitHub</a>
           <a href="https://linkedin.com/in/hussein-alamutu" target="_blank"><i class="fab fa-linkedin"></i> LinkedIn</a>
+          <a href="https://alamztech.com" target="_blank"><i class="fas fa-cubes"></i> Alamz Tech</a>
           <a href="https://ewd.alamztech.com" target="_blank"><i class="fas fa-terminal"></i> EarnWithDevOps</a>
           <a href="mailto:husseinalamutu@gmail.com"><i class="fas fa-envelope"></i> Email</a>
         </div>
@@ -2144,7 +2318,7 @@
 
   <!-- Interactive Scripts -->
   <script>
-    // Theme Toggling (Dark by default, persisted in localStorage)
+    // Theme Toggling (Light by default, persisted in localStorage)
     const themeToggleBtn = document.getElementById('themeToggle');
     const themeIcon = document.getElementById('themeIcon');
     const htmlElem = document.documentElement;
@@ -2171,11 +2345,11 @@
     });
 
     // Terminal Tab Switching
-    function switchTab(tabId) {
+    function switchTab(btn, tabId) {
       document.querySelectorAll('.terminal-tab').forEach(tab => tab.classList.remove('active'));
       document.querySelectorAll('.terminal-pane').forEach(pane => pane.classList.remove('active'));
 
-      event.currentTarget.classList.add('active');
+      btn.classList.add('active');
       const targetPane = document.getElementById(tabId);
       if (targetPane) {
         targetPane.classList.add('active');
